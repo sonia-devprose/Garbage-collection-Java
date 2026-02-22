@@ -14,6 +14,8 @@ This means you, as a Java developer, never need to manually release memory. Java
 ---
 
 ## 2. Understanding GC Through the Car Example
+<img width="953" height="728" alt="Screenshot 2026-02-22 055312" src="https://github.com/user-attachments/assets/9d2ddc15-da19-423c-8385-f5c165694f25" />
+
 
 Consider the following two-class setup — the recommended Java practice of separating class definition from the entry point:
 
@@ -39,6 +41,8 @@ public class Main {
 ```
 
 ### 2.1 What Happens Step by Step
+<img width="1078" height="666" alt="Screenshot 2026-02-22 055327" src="https://github.com/user-attachments/assets/0fac36a3-7b27-406e-9008-aa64802f6063" />
+
 
 **Step 1 — Objects Are Created on the Heap**
 When `new Car("Red")` and `new Car("Blue")` are called, two `Car` objects are allocated on the **heap**. Each object contains its own `color` field.
